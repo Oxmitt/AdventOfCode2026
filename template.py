@@ -1,3 +1,4 @@
+
 FILE = "example.txt"
 
 def read_file(file_input):
